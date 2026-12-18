@@ -15,7 +15,7 @@
     "start:community": "node community/server.js"
   },
   "dependencies": {
-    "acorn": "8.19.0",
+    "acorn": "8.19.2",
     "express": "^5.1.0",
     "parse5": "8.1.0"
   },
